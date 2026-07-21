@@ -1,0 +1,9 @@
+## Interface: 110105
+## Title: TrinketReadyAlert
+## Notes: Spielt einen Sound, wenn ein PvP-Trinket wieder bereit ist (alle Ehre-, Eroberungs- und Elite-Trinkets werden erkannt).
+## Author: enjoymygripz
+## Version: 1.2
+## IconTexture: 236376
+## SavedVariables: TrinketReadyAlertDB
+
+TrinketReadyAlert.lua 
